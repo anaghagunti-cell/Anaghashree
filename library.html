@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="registration.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+        }
+
+        header {
+            background-color: #183153;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: white;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #183153;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .welcome {
+            background-color: #dce8f5;
+            padding: 35px;
+            text-align: center;
+        }
+
+        .welcome h2 {
+            color: #183153;
+        }
+
+        .services {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .box {
+            display: inline-block;
+            background-color: white;
+            width: 180px;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .box h3 {
+            color: #183153;
+        }
+
+        .books {
+            padding: 30px;
+            text-align: center;
+        }
+
+        table {
+            width: 85%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th {
+            background-color: #183153;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eaf0f6;
+        }
+
+        .available {
+            color: green;
+            font-weight: bold;
+        }
+
+        .unavailable {
+            color: red;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #183153;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 LIBRARY MANAGEMENT SYSTEM</h1>
+        <p>Your Gateway to Knowledge</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="registration.html">Register</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="welcome">
+        <h2>Welcome to Our Digital Library</h2>
+        <p>
+            Explore books, discover new ideas and make learning
+            easier with our Library Management System.
+        </p>
+    </section>
+
+    <section class="services">
+
+        <h2>Our Library Services</h2>
+
+        <div class="box">
+            <h3>📖 Book Search</h3>
+            <p>Find your favourite books.</p>
+        </div>
+
+        <div class="box">
+            <h3>📚 Book Issue</h3>
+            <p>Issue books easily.</p>
+        </div>
+
+        <div class="box">
+            <h3>🔄 Book Return</h3>
+            <p>Manage book returns.</p>
+        </div>
+
+        <div class="box">
+            <h3>👨‍🎓 Registration</h3>
+            <p>Register as a student.</p>
+        </div>
+
+    </section>
+
+    <section class="books">
+
+        <h2>Available Books Collection</h2>
+
+        <table>
+            <tr>
+                <th>Book ID</th>
+                <th>Book Name</th>
+                <th>Author</th>
+                <th>Availability</th>
+            </tr>
+
+            <tr>
+                <td>B101</td>
+                <td>Wings of Fire</td>
+                <td>Dr. A.P.J. Abdul Kalam</td>
+                <td class="available">Available</td>
+            </tr>
+
+            <tr>
+                <td>B102</td>
+                <td>Harry Potter</td>
+                <td>J.K. Rowling</td>
+                <td class="unavailable">Issued</td>
+            </tr>
+
+            <tr>
+                <td>B103</td>
+                <td>The Alchemist</td>
+                <td>Paulo Coelho</td>
+                <td class="available">Available</td>
+            </tr>
+
+            <tr>
+                <td>B104</td>
+                <td>Rich Dad Poor Dad</td>
+                <td>Robert Kiyosaki</td>
+                <td class="available">Available</td>
+            </tr>
+
+            <tr>
+                <td>B105</td>
+                <td>Atomic Habits</td>
+                <td>James Clear</td>
+                <td class="unavailable">Issued</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+   
+
+</body>
+</html>
